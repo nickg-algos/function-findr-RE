@@ -6,7 +6,7 @@
 
   document.getElementById("all-set").innerHTML = `
     <div class="cf-box cf-live">
-      <h1>Congratulations,<br> your listing is now live</h1>
+      <h1>Congratulations,<br> your listing is now live!</h1>
       <p class="cf-live-email">Check email for details</p>
     </div>`;
 })();

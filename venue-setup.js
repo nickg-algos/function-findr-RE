@@ -205,7 +205,10 @@
 
   const addOption = (cat, group) => `<div class="add-row"><button type="button" class="vs-pill" data-add-option="${cat.id}.${group.id}">Add another option</button></div>`;
 
+  // Upload menu removed from every option at the founder's request (2026-12-02). To bring it back,
+  // delete the early return below.
   function uploadBlock(cat) {
+    return "";
     const file = state.cats[cat.id].file;
     return `<div class="upload-row">
       <button type="button" class="vs-pill vs-upload" data-upload="${cat.id}">Upload menu ${chevronIcon}</button>
@@ -301,7 +304,6 @@
       const c = state.cats[cat.id];
       const n = addedCount(cat.id);
       const parts = [];
-      if (c.file) parts.push("Menu uploaded");
       if (n) parts.push(`${n} added`);
       $(`[data-catsum="${cat.id}"]`).textContent = parts.join(", ");
     });
